@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\narka\\source\\repos\\pract3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85805F48-B5C5-448E-AC0B-C9514FF3173E}|pract3\\pract3.csproj|c:\\users\\narka\\source\\repos\\pract3\\pract3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85805F48-B5C5-448E-AC0B-C9514FF3173E}|pract3\\pract3.csproj|solutionrelative:pract3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\narka\\source\\repos\\pract3\\pract3\\Program.cs",
+              "RelativeDocumentMoniker": "pract3\\Program.cs",
+              "ToolTip": "C:\\Users\\narka\\source\\repos\\pract3\\pract3\\Program.cs*",
+              "RelativeToolTip": "pract3\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T14:08:18.382Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
